@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="wrap">
+
+        <header class="site-header">
+            <a class="brand" href="index.html">
+                <img src="logo.png" alt="Student Portal logo" width="46" height="46">
+                <span class="brand-name">Student Portal</span>
+            </a>
+
+            <nav class="menu">
+                <a class="menu-link" href="index.html">Sign in</a>
+                <a class="menu-link menu-link-active" href="dashboard.html">Dashboard</a>
+                <a class="menu-link" href="index.html#about">About</a>
+            </nav>
+        </header>
+
+        <section class="page-head">
+            <p class="tag">Fall semester 2026</p>
+            <h1 class="hero-title">Dashboard</h1>
+            <p class="hero-text" id="welcomeLine">
+                Signed in as a student.
+            </p>
+            <button type="button" class="btn btn-ghost" id="signOutBtn">Sign out</button>
+        </section>
+
+        <!-- Three summary cards. The numbers are written by script.js when the page opens. -->
+        <section class="section">
+            <div class="stats">
+                <div class="stat">
+                    <p class="stat-label">GPA</p>
+                    <p class="stat-value" id="statGpa">0.00</p>
+                    <p class="stat-note">out of 4.00</p>
+                </div>
+
+                <div class="stat">
+                    <p class="stat-label">Credit hours</p>
+                    <p class="stat-value" id="statCredits">0</p>
+                    <p class="stat-note">this semester</p>
+                </div>
+
+                <div class="stat">
+                    <p class="stat-label">Courses</p>
+                    <p class="stat-value" id="statCourses">0</p>
+                    <p class="stat-note">with a grade</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- The course table -->
+        <section class="section">
+            <h2 class="section-title">Your courses</h2>
+
+            <table class="info-table">
+                <tr>
+                    <th>Course</th>
+                    <th>Credits</th>
+                    <th>Grade</th>
+                    <th>Points</th>
+                </tr>
+                <tr>
+                    <td>Web Programming</td>
+                    <td>3</td>
+                    <td>A</td>
+                    <td>4.00</td>
+                </tr>
+                <tr>
+                    <td>Operating Systems</td>
+                    <td>3</td>
+                    <td>A-</td>
+                    <td>3.70</td>
+                </tr>
+                <tr>
+                    <td>Structured Programming</td>
+                    <td>3</td>
+                    <td>B+</td>
+                    <td>3.30</td>
+                </tr>
+                <tr>
+                    <td>Differential Equations and Numerical Analysis</td>
+                    <td>3</td>
+                    <td>B</td>
+                    <td>3.00</td>
+                </tr>
+                <tr>
+                    <td>Logic Design</td>
+                    <td>3</td>
+                    <td>A-</td>
+                    <td>3.70</td>
+                </tr>
+                <tr>
+                    <td>Introduction to Management</td>
+                    <td>2</td>
+                    <td>A</td>
+                    <td>4.00</td>
+                </tr>
+                <tr>
+                    <td>Security of Information Systems</td>
+                    <td>3</td>
+                    <td>B+</td>
+                    <td>3.30</td>
+                </tr>
+                <tr class="table-total">
+                    <td>GPA</td>
+                    <td>20</td>
+                    <td>&mdash;</td>
+                    <td>3.55</td>
+                </tr>
+            </table>
+
+            <p class="hint">
+                The last row is the total credit hours and the GPA they give. The grades in
+                this table are sample data that comes with the page; the calculator below is
+                where you try your own.
+            </p>
+        </section>
+
+        <!-- The GPA calculator -->
+        <section class="section">
+            <h2 class="section-title">GPA calculator</h2>
+
+            <div class="panel">
+                <p class="panel-text">
+                    Choose a grade for each course and press Calculate. Leave a course on
+                    &ldquo;Not counted&rdquo; and its hours stay out of the total.
+                </p>
+
+                <form id="gpaForm">
+
+                    <div class="calc-row">
+                        <span class="calc-name">Web Programming</span>
+                        <select id="grade1" class="input input-select">
+                            <option value="4.00">A</option>
+                            <option value="3.70">A-</option>
+                            <option value="3.30">B+</option>
+                            <option value="3.00">B</option>
+                            <option value="2.70">B-</option>
+                            <option value="2.30">C+</option>
+                            <option value="2.00">C</option>
+                            <option value="1.70">C-</option>
+                            <option value="1.00">D</option>
+                            <option value="0.00">F</option>
+                            <option value="-1">Not counted</option>
+                        </select>
+                        <input type="number" id="credits1" class="input input-small" min="0" max="6" step="1" value="3">
+                    </div>
+
+                    <div class="calc-row">
+                        <span class="calc-name">Operating Systems</span>
+                        <select id="grade2" class="input input-select">
+                            <option value="4.00">A</option>
+                            <option value="3.70">A-</option>
+                            <option value="3.30">B+</option>
+                            <option value="3.00">B</option>
+                            <option value="2.70">B-</option>
+                            <option value="2.30">C+</option>
+                            <option value="2.00">C</option>
+                            <option value="1.70">C-</option>
+                            <option value="1.00">D</option>
+                            <option value="0.00">F</option>
+                            <option value="-1">Not counted</option>
+                        </select>
+                        <input type="number" id="credits2" class="input input-small" min="0" max="6" step="1" value="3">
+                    </div>
+
+                    <div class="calc-row">
+                        <span class="calc-name">Structured Programming</span>
+                        <select id="grade3" class="input input-select">
+                            <option value="4.00">A</option>
+                            <option value="3.70">A-</option>
+                            <option value="3.30">B+</option>
+                            <option value="3.00">B</option>
+                            <option value="2.70">B-</option>
+                            <option value="2.30">C+</option>
+                            <option value="2.00">C</option>
+                            <option value="1.70">C-</option>
+                            <option value="1.00">D</option>
+                            <option value="0.00">F</option>
+                            <option value="-1">Not counted</option>
+                        </select>
+                        <input type="number" id="credits3" class="input input-small" min="0" max="6" step="1" value="3">
+                    </div>
+
+                    <div class="calc-row">
+                        <span class="calc-name">Differential Equations and Numerical Analysis</span>
+                        <select id="grade4" class="input input-select">
+                            <option value="4.00">A</option>
+                            <option value="3.70">A-</option>
+                            <option value="3.30">B+</option>
+                            <option value="3.00">B</option>
+                            <option value="2.70">B-</option>
+                            <option value="2.30">C+</option>
+                            <option value="2.00">C</option>
+                            <option value="1.70">C-</option>
+                            <option value="1.00">D</option>
+                            <option value="0.00">F</option>
+                            <option value="-1">Not counted</option>
+                        </select>
+                        <input type="number" id="credits4" class="input input-small" min="0" max="6" step="1" value="3">
+                    </div>
+
+                    <div class="calc-row">
+                        <span class="calc-name">Logic Design</span>
+                        <select id="grade5" class="input input-select">
+                            <option value="4.00">A</option>
+                            <option value="3.70">A-</option>
+                            <option value="3.30">B+</option>
+                            <option value="3.00">B</option>
+                            <option value="2.70">B-</option>
+                            <option value="2.30">C+</option>
+                            <option value="2.00">C</option>
+                            <option value="1.70">C-</option>
+                            <option value="1.00">D</option>
+                            <option value="0.00">F</option>
+                            <option value="-1">Not counted</option>
+                        </select>
+                        <input type="number" id="credits5" class="input input-small" min="0" max="6" step="1" value="3">
+                    </div>
+
+                    <div class="calc-row">
+                        <span class="calc-name">Introduction to Management</span>
+                        <select id="grade6" class="input input-select">
+                            <option value="4.00">A</option>
+                            <option value="3.70">A-</option>
+                            <option value="3.30">B+</option>
+                            <option value="3.00">B</option>
+                            <option value="2.70">B-</option>
+                            <option value="2.30">C+</option>
+                            <option value="2.00">C</option>
+                            <option value="1.70">C-</option>
+                            <option value="1.00">D</option>
+                            <option value="0.00">F</option>
+                            <option value="-1">Not counted</option>
+                        </select>
+                        <input type="number" id="credits6" class="input input-small" min="0" max="6" step="1" value="2">
+                    </div>
+
+                    <div class="calc-row">
+                        <span class="calc-name">Security of Information Systems</span>
+                        <select id="grade7" class="input input-select">
+                            <option value="4.00">A</option>
+                            <option value="3.70">A-</option>
+                            <option value="3.30">B+</option>
+                            <option value="3.00">B</option>
+                            <option value="2.70">B-</option>
+                            <option value="2.30">C+</option>
+                            <option value="2.00">C</option>
+                            <option value="1.70">C-</option>
+                            <option value="1.00">D</option>
+                            <option value="0.00">F</option>
+                            <option value="-1">Not counted</option>
+                        </select>
+                        <input type="number" id="credits7" class="input input-small" min="0" max="6" step="1" value="3">
+                    </div>
+
+                    <button type="submit" class="btn">Calculate GPA</button>
+                    <button type="reset" class="btn btn-ghost">Clear</button>
+                </form>
+
+                <p class="output" id="gpaResult">Press Calculate to see your GPA.</p>
+                <p class="hint" id="gpaHint">
+                    GPA = the sum of (grade points &times; credit hours), divided by the total credit hours.
+                </p>
+            </div>
+        </section>
+
+        <hr class="line">
+
+        <footer class="site-footer">
+            <p class="footer-text">
+                Yousef Mohamed Elsayed &middot; Shahd Elshahat Gamal
+            </p>
+            <p class="footer-text">
+                <a class="footer-link" href="index.html">Back to the sign-in page</a>
+            </p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

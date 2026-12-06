@@ -1,0 +1,507 @@
+/* =============================================================
+   Student Portal - style.css
+   1. Global      2. Header     3. Hero       4. Cards
+   5. Table       6. Lists      7. Panels     8. Forms
+   9. Split       10. Stats     11. Calculator  12. Footer
+   13. Small screens
+   ============================================================= */
+
+/* ---------- 1. Global ---------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #070b14;
+    color: #d6e4f0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    color: #ffffff;
+    line-height: 1.2;
+}
+
+mark {
+    background-color: #22e0ff;
+    color: #04121a;
+    padding: 0 6px;
+    border-radius: 4px;
+}
+
+.wrap {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 18px 40px 18px;
+}
+
+/* ---------- 2. Header ---------- */
+
+.site-header {
+    width: 100%;
+    padding: 18px 0;
+    border-bottom: 1px solid #1d3a55;
+}
+
+.brand {
+    display: inline-block;
+    width: 47%;
+    vertical-align: middle;
+    text-decoration: none;
+}
+
+.brand img {
+    vertical-align: middle;
+    border-radius: 10px;
+}
+
+.brand-name {
+    color: #22e0ff;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    vertical-align: middle;
+    margin-left: 8px;
+}
+
+.menu {
+    display: inline-block;
+    width: 52%;
+    text-align: right;
+    vertical-align: middle;
+}
+
+.menu-link {
+    color: #9fb4c9;
+    font-size: 14px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-decoration: none;
+    margin-left: 18px;
+}
+
+.menu-link-active {
+    color: #ff2d95;
+    border-bottom: 2px solid #ff2d95;
+    padding-bottom: 3px;
+}
+
+/* ---------- 3. Hero ---------- */
+
+.hero {
+    padding: 54px 0 26px 0;
+}
+
+.page-head {
+    padding: 44px 0 4px 0;
+}
+
+.tag {
+    color: #9dff5a;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.hero-title {
+    font-size: 40px;
+    margin-bottom: 16px;
+    letter-spacing: 1px;
+}
+
+.hero-text {
+    max-width: 640px;
+    color: #a9bccd;
+    margin-bottom: 22px;
+}
+
+.hero-image {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border: 1px solid #1d3a55;
+    border-radius: 14px;
+    margin-bottom: 18px;
+}
+
+/* ---------- 4. Cards ---------- */
+
+.section {
+    padding: 34px 0 8px 0;
+}
+
+.section-title {
+    font-size: 24px;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+}
+
+.sub-title {
+    color: #9dff5a;
+    font-size: 18px;
+    margin: 26px 0 10px 0;
+}
+
+.cards {
+    width: 100%;
+}
+
+.card {
+    display: inline-block;
+    width: 31%;
+    vertical-align: top;
+    background-color: #0d1526;
+    border: 1px solid #1d3a55;
+    border-top: 3px solid #22e0ff;
+    border-radius: 14px;
+    padding: 18px 16px;
+    margin: 0 2% 18px 0;
+}
+
+.card-title {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.card-text {
+    color: #a9bccd;
+    font-size: 15px;
+}
+
+.card-tag {
+    color: #ff2d95;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-top: 12px;
+}
+
+/* ---------- 5. Table ---------- */
+
+.info-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #0b1220;
+    border: 1px solid #1d3a55;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+
+.info-table th {
+    background-color: #122033;
+    color: #22e0ff;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-align: left;
+    padding: 12px 14px;
+    border-bottom: 1px solid #1d3a55;
+}
+
+.info-table td {
+    color: #c3d3e2;
+    font-size: 15px;
+    padding: 12px 14px;
+    border-bottom: 1px solid #14263a;
+    vertical-align: top;
+}
+
+.table-total td {
+    background-color: #122033;
+    color: #ffffff;
+    font-weight: 700;
+}
+
+/* ---------- 6. Lists ---------- */
+
+.feature-list {
+    margin: 0 0 10px 24px;
+    color: #b9cadb;
+}
+
+.feature-list li {
+    margin-bottom: 8px;
+}
+
+/* ---------- 7. Panels ---------- */
+
+.panel {
+    background-color: #0d1526;
+    border: 1px solid #1d3a55;
+    border-left: 3px solid #22e0ff;
+    border-radius: 14px;
+    padding: 22px 20px;
+    margin: 22px 0;
+}
+
+.panel-warn {
+    border-left-color: #ff2d95;
+    margin-top: 0;
+}
+
+.panel-title {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.panel-text {
+    color: #a9bccd;
+    font-size: 15px;
+    margin-bottom: 14px;
+}
+
+.hint {
+    color: #7f93a8;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+/* ---------- 8. Forms ---------- */
+
+.label {
+    display: inline-block;
+    color: #9fb4c9;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin: 10px 0 6px 0;
+}
+
+.input {
+    width: 100%;
+    max-width: 420px;
+    background-color: #070f1c;
+    color: #d6e4f0;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    font-size: 15px;
+    padding: 10px 12px;
+    border: 1px solid #24405c;
+    border-radius: 8px;
+    margin-bottom: 6px;
+}
+
+.input-select {
+    max-width: 170px;
+}
+
+.input-small {
+    max-width: 80px;
+}
+
+.input:focus {
+    outline: 2px solid #22e0ff;
+    outline-offset: 1px;
+}
+
+input[type="checkbox"] {
+    margin: 10px 6px 10px 0;
+    vertical-align: middle;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #22e0ff;
+    color: #04121a;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 11px 22px;
+    border: 1px solid #22e0ff;
+    border-radius: 10px;
+    margin: 16px 8px 4px 0;
+    cursor: pointer;
+}
+
+.btn:focus {
+    outline: 2px solid #ff2d95;
+    outline-offset: 2px;
+}
+
+.btn-ghost {
+    background-color: transparent;
+    color: #22e0ff;
+}
+
+.result {
+    border: 1px solid #24405c;
+    background-color: #071019;
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin-top: 16px;
+    color: #9fb4c9;
+    font-size: 14px;
+}
+
+.result-error {
+    border-color: #ff2d95;
+    background-color: #1c0a14;
+    color: #ffd7ea;
+}
+
+.result-ok {
+    border-color: #9dff5a;
+    background-color: #0b1a0b;
+    color: #dcffc9;
+}
+
+.output {
+    background-color: #071019;
+    color: #9dff5a;
+    font-family: "Consolas", "Courier New", monospace;
+    font-size: 16px;
+    letter-spacing: 1px;
+    border: 1px dashed #22e0ff;
+    border-radius: 10px;
+    padding: 14px;
+    margin-top: 18px;
+}
+
+/* ---------- 9. Split (the two columns of the sign-in page) ---------- */
+
+.split {
+    width: 100%;
+}
+
+.split-left {
+    display: inline-block;
+    width: 56%;
+    vertical-align: top;
+    padding-right: 2%;
+}
+
+.split-right {
+    display: inline-block;
+    width: 41%;
+    vertical-align: top;
+}
+
+/* ---------- 10. Stats ---------- */
+
+.stats {
+    width: 100%;
+}
+
+.stat {
+    display: inline-block;
+    width: 31%;
+    vertical-align: top;
+    background-color: #0d1526;
+    border: 1px solid #1d3a55;
+    border-top: 3px solid #22e0ff;
+    border-radius: 14px;
+    padding: 16px;
+    margin: 0 2% 18px 0;
+}
+
+.stat-label {
+    color: #9fb4c9;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.stat-value {
+    color: #ffffff;
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.stat-note {
+    color: #7f93a8;
+    font-size: 12px;
+}
+
+/* ---------- 11. Calculator rows ---------- */
+
+.calc-row {
+    padding: 10px 0;
+    border-bottom: 1px solid #14263a;
+}
+
+.calc-name {
+    display: inline-block;
+    width: 47%;
+    color: #c3d3e2;
+    font-size: 15px;
+    vertical-align: middle;
+    padding-right: 8px;
+}
+
+.calc-row .input {
+    margin-bottom: 0;
+    vertical-align: middle;
+}
+
+/* ---------- 12. Footer ---------- */
+
+.line {
+    border: 0;
+    border-top: 1px solid #1d3a55;
+    margin: 30px 0 16px 0;
+}
+
+.site-footer {
+    text-align: center;
+}
+
+.footer-text {
+    color: #6f8296;
+    font-size: 13px;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+}
+
+.footer-link {
+    color: #22e0ff;
+    text-decoration: none;
+}
+
+/* ---------- 13. Small screens ---------- */
+
+@media (max-width: 720px) {
+    .brand, .menu {
+        width: 100%;
+        text-align: left;
+    }
+    .menu {
+        margin-top: 10px;
+    }
+    .menu-link {
+        margin: 0 14px 0 0;
+    }
+    .card, .stat, .split-left, .split-right {
+        width: 100%;
+        margin-right: 0;
+        padding-right: 0;
+    }
+    .calc-name {
+        display: block;
+        width: 100%;
+        margin-bottom: 6px;
+    }
+    .info-table th {
+        font-size: 11px;
+        letter-spacing: 0;
+        padding: 9px 6px;
+    }
+    .info-table td {
+        font-size: 13px;
+        padding: 9px 6px;
+    }
+    .hero-title {
+        font-size: 30px;
+    }
+}

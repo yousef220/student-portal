@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal | Sign in</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="wrap">
+
+        <header class="site-header">
+            <a class="brand" href="index.html">
+                <img src="logo.png" alt="Student Portal logo" width="46" height="46">
+                <span class="brand-name">Student Portal</span>
+            </a>
+
+            <nav class="menu">
+                <a class="menu-link menu-link-active" href="index.html">Sign in</a>
+                <a class="menu-link" href="dashboard.html">Dashboard</a>
+                <a class="menu-link" href="#about">About</a>
+            </nav>
+        </header>
+
+        <section class="hero">
+            <p class="tag">Fall semester 2026</p>
+            <h1 class="hero-title">Your whole <mark>semester</mark> on one page.</h1>
+            <p class="hero-text">
+                Sign in with your student number and see your courses, your grades and your
+                GPA in one place. Change a grade in the calculator and the GPA updates, so you
+                can see what a mark is worth before the semester ends.
+            </p>
+        </section>
+
+        <!-- Sign-in block: the form, its result box, and the note about what this build can do -->
+        <section class="section" id="signin">
+            <div class="split">
+
+                <div class="split-left">
+                    <div class="panel">
+                        <h2 class="panel-title">Sign in</h2>
+                        <p class="panel-text">
+                            Fill the four fields and press Sign in. The page checks them before
+                            it opens your dashboard.
+                        </p>
+
+                        <!-- novalidate: the browser's own bubbles are turned off so the page
+                             can show every message in the same box, in the same style. -->
+                        <form id="loginForm" novalidate>
+                            <label for="studentId" class="label">Student number</label><br>
+                            <input type="text" id="studentId" name="studentId" placeholder="224100636" class="input"><br>
+
+                            <label for="studentEmail" class="label">University email</label><br>
+                            <input type="email" id="studentEmail" name="studentEmail" placeholder="you@university.edu" class="input"><br>
+
+                            <label for="studentPassword" class="label">Password</label><br>
+                            <input type="password" id="studentPassword" name="studentPassword" placeholder="At least 8 characters" class="input"><br>
+
+                            <label for="studentLevel" class="label">Level</label><br>
+                            <select id="studentLevel" name="studentLevel" class="input input-select">
+                                <option value="">Choose your level</option>
+                                <option value="Level 1">Level 1</option>
+                                <option value="Level 2">Level 2</option>
+                                <option value="Level 3">Level 3</option>
+                                <option value="Level 4">Level 4</option>
+                            </select><br>
+
+                            <input type="checkbox" id="showPassword" name="showPassword" value="show">
+                            <label for="showPassword">Show the password while I type</label><br>
+
+                            <button type="submit" class="btn">Sign in</button>
+                            <button type="reset" class="btn btn-ghost">Clear</button>
+                        </form>
+
+                        <p class="result" id="loginResult">The result of the check appears here.</p>
+                    </div>
+                </div>
+
+                <div class="split-right">
+                    <img src="hero.png" alt="A preview of the dashboard: summary cards, a course table and a chart" width="400" height="257" class="hero-image">
+
+                    <div class="panel panel-warn">
+                        <h3 class="panel-title">What this build does not do</h3>
+                        <p class="panel-text">
+                            There is no server behind this page. Nothing you type is sent
+                            anywhere, no account is created, and the password is never stored or
+                            compared with a real record. The form only checks its own fields in
+                            your browser, then opens the dashboard with sample data.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- What the portal does -->
+        <section class="section">
+            <h2 class="section-title">What you get</h2>
+
+            <div class="cards">
+                <div class="card">
+                    <h3 class="card-title">Courses and grades</h3>
+                    <p class="card-text">
+                        Every course of the semester in one table, with its credit hours, its
+                        grade and the points that grade is worth.
+                    </p>
+                    <p class="card-tag">One table, no searching</p>
+                </div>
+
+                <div class="card">
+                    <h3 class="card-title">GPA calculator</h3>
+                    <p class="card-text">
+                        Pick a grade for any course and press Calculate. The page counts the
+                        credit hours and gives the GPA out of 4.00.
+                    </p>
+                    <p class="card-tag">Updates in one press</p>
+                </div>
+
+                <div class="card">
+                    <h3 class="card-title">Works on its own</h3>
+                    <p class="card-text">
+                        The whole portal is a few files. Open the page from a folder on any
+                        computer and it still works, with or without internet.
+                    </p>
+                    <p class="card-tag">No install, no sign-up</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- How the number is counted -->
+        <section class="section" id="about">
+            <h2 class="section-title">How the GPA is counted</h2>
+
+            <p class="panel-text">
+                Each grade is worth a number of points. The points are multiplied by the
+                credit hours of the course, the results are added together, and the total is
+                divided by the credit hours. A course with more hours moves the GPA more.
+            </p>
+
+            <table class="info-table">
+                <tr>
+                    <th>Grade</th>
+                    <th>Points</th>
+                    <th>Meaning</th>
+                </tr>
+                <tr>
+                    <td>A</td>
+                    <td>4.00</td>
+                    <td>Excellent</td>
+                </tr>
+                <tr>
+                    <td>A-</td>
+                    <td>3.70</td>
+                    <td>Very good</td>
+                </tr>
+                <tr>
+                    <td>B+</td>
+                    <td>3.30</td>
+                    <td>Good, above the middle</td>
+                </tr>
+                <tr>
+                    <td>B</td>
+                    <td>3.00</td>
+                    <td>Good</td>
+                </tr>
+                <tr>
+                    <td>B-</td>
+                    <td>2.70</td>
+                    <td>Good, below the middle</td>
+                </tr>
+                <tr>
+                    <td>C+</td>
+                    <td>2.30</td>
+                    <td>Pass, above the middle</td>
+                </tr>
+                <tr>
+                    <td>C</td>
+                    <td>2.00</td>
+                    <td>Pass</td>
+                </tr>
+                <tr>
+                    <td>C-</td>
+                    <td>1.70</td>
+                    <td>Pass, below the middle</td>
+                </tr>
+                <tr>
+                    <td>D</td>
+                    <td>1.00</td>
+                    <td>Weak pass</td>
+                </tr>
+                <tr>
+                    <td>F</td>
+                    <td>0.00</td>
+                    <td>Fail, no points</td>
+                </tr>
+            </table>
+
+            <h3 class="sub-title">What you can do here</h3>
+            <ul class="feature-list">
+                <li>Sign in with your student number, your email, your password and your level.</li>
+                <li>Read your courses and grades in one table instead of four different pages.</li>
+                <li>Try a grade in the calculator and see the GPA it would give you.</li>
+                <li>Sign out when you are on a shared computer.</li>
+            </ul>
+
+            <h3 class="sub-title">Your data</h3>
+            <p class="panel-text">
+                This build keeps everything in the browser. The name and level you sign in
+                with are held in the browser's own storage for the visit, so the dashboard can
+                greet you, and they are cleared when you press Sign out. No password is kept.
+            </p>
+        </section>
+
+        <hr class="line">
+
+        <footer class="site-footer">
+            <p class="footer-text">
+                Yousef Mohamed Elsayed &middot; Shahd Elshahat Gamal
+            </p>
+            <p class="footer-text">
+                <a class="footer-link" href="dashboard.html">Open the dashboard</a>
+            </p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
